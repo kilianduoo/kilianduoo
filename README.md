@@ -1,4 +1,3 @@
-
 <!-- GitHub Profile README | kilianduoo -->
 
 <div align="center">
@@ -63,13 +62,8 @@ Practical experience with network infrastructure, traffic control and security c
 
 <p align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=kilianduoo&show_icons=true&include_all_commits=true&show=contributions&contribs_include_own_repos=true&bg_color=0B1220&title_color=60A5FA&text_color=FFFFFF&icon_color=60A5FA&hide_border=true" />
-<img
-  height="165"
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=kilianduoo&layout=compact&langs_count=8&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&bg_color=0B1220&title_color=60A5FA&text_color=FFFFFF&hide_border=true&cache_seconds=3600"
-  alt="Most Used Languages"
-/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=kilianduoo&layout=compact&langs_count=8&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&bg_color=0B1220&title_color=60A5FA&text_color=FFFFFF&hide_border=true" />
 </p>
-
 
 
 ## Contribution activity
